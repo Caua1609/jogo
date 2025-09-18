@@ -1,0 +1,144 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  html, body {
+    height: 100%;
+    font-family: 'Segoe UI', sans-serif;
+  }
+  
+ 
+  .capa {
+    background-image: url('https://i.imgur.com/GtqU7Mi.jpg');
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  
+  .capa .conteudo {
+    background-color: rgba(0, 0, 0, 0.7);
+    padding: 40px 60px;
+    border-radius: 15px;
+    text-align: center;
+    color: #fff;
+  }
+  
+  .capa h1 {
+    font-size: 4rem;
+    color: #ffffff;
+    margin-bottom: 20px;
+    text-shadow: 2px 2px 4px #000;
+  }
+  
+  .capa p {
+    font-size: 1.4rem;
+    margin-bottom: 30px;
+    text-shadow: 1px 1px 2px #000;
+  }
+  
+  .capa button {
+    background-color: #ff0000;
+    color: white;
+    font-size: 1.2rem;
+    padding: 15px 35px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+  }
+  
+  .capa button:hover {
+    background-color: #cc0000;
+    transform: scale(1.05);
+  }
+  
+ 
+  body {
+    background-image: url('../img/fundo.jpeg');
+    background-size: cover;
+    background-repeat: no-repeat;
+    cursor: url('../img/mao.png') 30 30, auto;
+  }
+  
+  .caveira1 { width: 50px; height: 50px; }
+  .caveira2 { width: 70px; height: 70px; }
+  .caveira3 { width: 90px; height: 90px; }
+  
+  .ladoA { transform: scaleX(1); }
+  .ladoB { transform: scaleX(-1); }
+  
+  .painel {
+    position: absolute;
+    width: 700px;
+    left: 0;
+    bottom: 0;
+    padding: 10px;
+    background: rgba(255, 255, 255, 0.7);
+    border-top: 2px solid #fff;
+  }
+  
+  .vidas {
+    display: flex;
+    flex-direction: row;
+  }
+  
+  .cronometro {
+    float: left;
+    font-size: 18px;
+    font-weight: bold;
+    margin-top: 10px;
+  }
+  
+ 
+  .tela-final {
+    background-image: url('../img/fundo.jpeg');
+    background-size: cover;
+    background-position: center;
+  }
+  
+  .container {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: #fff;
+    background-color: rgba(0, 0, 0, 0.7);
+  }
+  
+  .container h1 {
+    font-size: 3rem;
+    margin-bottom: 20px;
+    color: #f1f0e8;
+    text-shadow: 2px 2px 5px #000;
+  }
+  
+  .container img {
+    max-width: 300px;
+    margin-bottom: 30px;
+  }
+  
+  .container button {
+    background-color: #28a745;
+    color: white;
+    font-size: 1.2rem;
+    padding: 12px 30px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s ease;
+  }
+  
+  .container button:hover {
+    background-color: #218838;
+    transform: scale(1.05);
+  }
+  
+  
